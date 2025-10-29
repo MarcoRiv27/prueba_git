@@ -1,0 +1,4 @@
+- Cascada: fases secuenciales
+- Iterativa
+- Espiral
+- Modelos Hibridos
